@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A pink, sparkly birthday surprise made especially for Ashaa."
+    />
+    <title>Happy Birthday, Ashaa!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-glow glow-one" aria-hidden="true"></div>
+    <div class="bg-glow glow-two" aria-hidden="true"></div>
+    <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+    <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Ashaa's birthday page">Ashaa</a>
+      <p class="top-note">A little surprise, made with love <span aria-hidden="true">♡</span></p>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="birthday-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> Today is all about you <span aria-hidden="true">✦</span></p>
+          <h1 id="birthday-title">Happy Birthday,<br /><span>Ashaa!</span></h1>
+          <p class="lead">
+            A little box of birthday magic, just for a wonderful friend.
+            Tap the gift to open it and see your surprise!
+          </p>
+          <button class="open-prompt" id="openGift" type="button">
+            Open your birthday gift <span aria-hidden="true">♡</span>
+          </button>
+          <p class="hint">Go on, it’s waiting for you <span aria-hidden="true">✨</span></p>
+        </div>
+
+        <div class="hero-art">
+          <button
+            class="gift-box"
+            id="gift"
+            type="button"
+            aria-label="Open Ashaa's birthday gift"
+            aria-expanded="false"
+            aria-controls="birthday-surprise"
+          >
+            <span class="gift-lid" aria-hidden="true">
+              <span class="gift-bow"></span>
+            </span>
+            <span class="gift-box-body" aria-hidden="true">
+              <span class="ribbon ribbon-horizontal"></span>
+              <span class="ribbon ribbon-vertical"></span>
+              <span class="gift-message">For Ashaa</span>
+            </span>
+            <span class="gift-sparkle sparkle-one" aria-hidden="true">✦</span>
+            <span class="gift-sparkle sparkle-two" aria-hidden="true">✧</span>
+          </button>
+          <p class="gift-caption">Your surprise is inside!</p>
+        </div>
+      </section>
+
+      <section
+        class="birthday-surprise"
+        id="birthday-surprise"
+        aria-labelledby="surprise-title"
+        aria-live="polite"
+        hidden
+      >
+        <div class="surprise-copy">
+          <p class="eyebrow">A wish from the heart <span aria-hidden="true">💌</span></p>
+          <h2 id="surprise-title">For you, Ashaa</h2>
+          <div class="birthday-message" id="birthdayMessage">
+            <p data-message>
+              Happy birthday, Ashaa! I hope your special day is filled with laughter,
+              warmth, and all the little things that make you smile.
+            </p>
+            <p data-message>
+              May happiness find you in every season, and may you succeed in everything
+              you do. I hope the future ahead of you is bright, beautiful, and full of
+              wonderful possibilities.
+            </p>
+            <p data-message>
+              Most of all, I hope we always stay by each other’s side and remain friends
+              forever. You are one of the most beautiful people my eyes have ever seen.
+            </p>
+          </div>
+          <p class="signature">With love and friendship, always <span aria-hidden="true">♡</span></p>
+        </div>
+
+        <div class="cake-scene" role="img" aria-label="A pink birthday cake with three glowing candles">
+          <div class="cake-sparkle cake-sparkle-one" aria-hidden="true">✦</div>
+          <div class="cake-sparkle cake-sparkle-two" aria-hidden="true">✧</div>
+          <p class="cake-caption">Make a wish!</p>
+          <div class="candles" aria-hidden="true">
+            <span class="candle"><i class="flame"></i></span>
+            <span class="candle"><i class="flame"></i></span>
+            <span class="candle"><i class="flame"></i></span>
+          </div>
+          <div class="cake cake-top"></div>
+          <div class="cake cake-middle"></div>
+          <div class="cake cake-bottom"></div>
+          <div class="cake-plate"></div>
+          <span class="cake-heart" aria-hidden="true">♡</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made especially for Ashaa <span aria-hidden="true">♡ ✨ 🎂</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
